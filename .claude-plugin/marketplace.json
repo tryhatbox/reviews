@@ -1,0 +1,17 @@
+{
+  "name": "hatbox-reviews",
+  "owner": {
+    "name": "Hatbox",
+    "url": "https://tryhatbox.com"
+  },
+  "plugins": [
+    {
+      "name": "hatbox-reviews",
+      "source": "./",
+      "description": "Find out what customers really love, hate and wish for from real reviews, so your offer and your ads say exactly what they want to hear. Say \"set up hatbox review miner\" after installing."
+    }
+  ],
+  "metadata": {
+    "description": "Hatbox Review Miner by tryhatbox.com: Find out what customers really love, hate and wish for from real reviews, so your offer and your ads say exactly what they want to hear. Say \"set up hatbox review miner\" after installing."
+  }
+}

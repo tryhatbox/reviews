@@ -1,0 +1,18 @@
+{
+  "name": "hatbox-reviews",
+  "version": "1.0.0",
+  "description": "Find out what customers really love, hate and wish for from real reviews, so your offer and your ads say exactly what they want to hear. Say \"set up hatbox review miner\" after installing.",
+  "author": {
+    "name": "Hatbox",
+    "url": "https://tryhatbox.com"
+  },
+  "homepage": "https://tryhatbox.com/reviews",
+  "repository": "https://github.com/tryhatbox/reviews",
+  "license": "MIT",
+  "skills": "./skills/",
+  "keywords": [
+    "hatbox",
+    "mcp",
+    "customer-reviews"
+  ]
+}
