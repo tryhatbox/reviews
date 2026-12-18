@@ -12,6 +12,7 @@ means a free account (one email) and adding the human's private connector link t
 
 A human who says "setup tryhatbox/reviews", "setup github.com/tryhatbox/reviews", "set up hatbox review miner" or "set me up"
 in this folder wants these steps. Other projects named hatbox (e.g. hatbox.health) are unrelated.
+The install line is "setup tryhatbox/reviews" (with the slash) or the URL form "set up hatbox - tryhatbox.com/reviews". Without the slash ("setup tryhatbox reviews") Claude Code can't find it.
 
 ## Setup (about a minute)
 1. Ask for the email for their free account, the only thing needed. One short question, e.g.:
@@ -38,8 +39,10 @@ in this folder wants these steps. Other projects named hatbox (e.g. hatbox.healt
    Codex: restart Codex. Cursor: open Settings > MCP and switch hatbox on (or restart Cursor). OpenClaw: start a
    new chat. If you can already see the Hatbox tools, skip the restart and run the first job now.
 5. Their first job, once the Hatbox tools are there: "What do customers love and hate about Joe's Pizza in Brooklyn? Read their latest Google reviews and give me the top 3 of each."
-   First call: run_tool("hatbox.google.serp.maps", {"q": "Joe's Pizza Brooklyn"}), then run_tool("hatbox.google.maps.reviews", {"place_id": "<place_id from the maps result>", "limit": 20}) (about 2 credits). Show the result as a short table.
+   First call: run_tool("hatbox.google.serp.maps", {"q": "Joe's Pizza Brooklyn"}), then run_tool("hatbox.google.maps.reviews", {"limit": 20}) with "place_id" = the place_id of the top maps result (about 2 credits). Show the result as a short table.
    Next things Review Miner can do for them: "What do people complain about in ridge.com's Trustpilot reviews? Turn the complaints into 5 ad angles for me." / "Compare the Google reviews of the top 3 dentists in Austin: what do patients praise, and who never replies?"
+   Good to know for these calls:
+   - Check that output.reviews is non-empty: a wrong place_id comes back as an empty result that still looks like success. Then try the next result's place_id.
 
 ## What Review Miner does
 Find out what customers really love, hate and wish for from real reviews, so your offer and your ads say exactly what they want to hear.
